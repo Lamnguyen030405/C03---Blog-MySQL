@@ -1,0 +1,21 @@
+{
+  "scripts": {
+    "dev": "nodemon src/app.js",
+    "watch-scss": "sass --watch src/scss/app.scss public/css/style.css",
+    "format": "prettier --write \"src/**/*.js\""
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-handlebars": "^9.0.1",
+    "method-override": "^3.0.0",
+    "morgan": "^1.10.1",
+    "mysql2": "^3.22.5",
+    "nodemon": "^3.1.14"
+  },
+  "type": "module",
+  "devDependencies": {
+    "prettier": "^3.8.4",
+    "sass": "^1.100.0"
+  }
+}
